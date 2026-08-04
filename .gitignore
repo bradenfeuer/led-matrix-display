@@ -1,0 +1,12 @@
+# Never commit real credentials — fill in the #defines locally only
+secrets.h
+*.local.h
+
+# Build artifacts
+build/
+*.bin
+*.elf
+
+# OS junk
+.DS_Store
+Thumbs.db
