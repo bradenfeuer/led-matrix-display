@@ -6,6 +6,9 @@
 
 A Wi-Fi desk dashboard on a 128×32 RGB LED matrix: **Spotify now-playing** with a live progress bar and scrolling track/artist, **weather** (Open-Meteo), **Todoist tasks**, **stock quotes** (Finnhub), and an NTP-synced clock — falling back to an animated aurora with a twinkling starfield when nothing is playing.
 
+**📂 Source code:** [`firmware/matrix_dashboard/matrix_dashboard.ino`](firmware/matrix_dashboard/matrix_dashboard.ino) — FreeRTOS tasks, API clients, render loop, watchdogs · [`firmware/matrix_dashboard/images.h`](firmware/matrix_dashboard/images.h) — bitmap icons
+**🔌 Hardware:** [`docs/images/schematic.png`](docs/images/schematic.png) · [`docs/images/pcb-layout.png`](docs/images/pcb-layout.png)
+
 ## Architecture
 
 - **One FreeRTOS task per API**, all pinned to core 0, so the render loop on core 1 never blocks on network I/O
