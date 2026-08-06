@@ -16,7 +16,6 @@ A Wi-Fi desk dashboard on a 128×32 RGB LED matrix: **Spotify now-playing** with
 - **Dirty-region rendering:** each screen zone repaints only when its data changes, eliminating flicker
 - **Self-healing watchdogs:** Wi-Fi auto-reconnect, stale TLS connection reset, and a full `ESP.restart()` if no network call succeeds for 15 minutes
 
-```
 ```mermaid
 flowchart LR
     subgraph C0["CORE 0 — network tasks"]
@@ -34,7 +33,6 @@ flowchart LR
     T --> M
     K --> M
     M --> R
-```
 ```
 
 ## Hardware
