@@ -48,13 +48,13 @@ flowchart LR
 
 This project's best lessons came from hardware failures, not code:
 
-- **Sagging supply rails** — full-white frames browned out the panels; diagnosed supply sag under load and resized the power budget
-- **Burned-out barrel connector** — the stock connector couldn't carry sustained panel current and cooked itself; replaced with screw terminals rated for the job
-- **Signal integrity on jumper wires** — glitching pixels traced to crosstalk/ringing on loose HUB75 jumpers, which motivated designing a proper PCB
+- **Sagging supply rails:** full-white frames browned out the panels; diagnosed supply sag under load and resized the power budget
+- **Burned-out barrel connector:** the stock connector couldn't carry sustained panel current and cooked itself; replaced with screw terminals rated for the job
+- **Signal integrity on jumper wires:** glitching pixels traced to crosstalk/ringing on loose HUB75 jumpers, which motivated designing a proper PCB
 
 ### Custom PCB
 
-First board I've designed — KiCad, fabricated by JLCPCB. ESP32 socket, HUB75 header, screw-terminal power input with bulk decoupling (2× 470 µF + 100 nF), barrel-jack option, and 17 labeled test points for bring-up.
+First board I've designed. KiCad, fabricated by JLCPCB. ESP32 socket, HUB75 header, screw-terminal power input with bulk decoupling (2× 470 µF + 100 nF), barrel-jack, and 17 labeled test points for bring-up.
 
 | Layout | 3D render | Schematic |
 |---|---|---|
